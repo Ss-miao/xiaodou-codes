@@ -4,7 +4,7 @@
 [![GitHub Pages 实时看板](https://img.shields.io/badge/在线实时看板-GitHub_Pages-2563eb?style=flat-square)](https://ss-miao.github.io/xiaodou-codes/)
 [![100%公益免费](https://img.shields.io/badge/接力豆官网-jielidou.xyz-111827?style=flat-square)](https://jielidou.xyz/?from=github)
 
-> **每小时自动同步实时库存** · 最近更新：`2026-12-08 15:22 (北京时间)`  
+> **每小时自动同步实时库存** · 最近更新：`2026-12-08 15:30 (北京时间)`  
 > 整理 2026 字节跳动 **豆包「小豆 AI / 小豆包」**、**Meta MUSE（10亿 Token）** 与 **up喵 AI（+30 永久积分）** 免费内测邀请码的**实时有效码池**、**30 秒激活回传图文攻略**与**防黄牛避坑指南**。  
 > 在线实时看板（GitHub Pages）：👉 **https://ss-miao.github.io/xiaodou-codes/**  
 > 接力豆公益领码主站：👉 **https://jielidou.xyz/?from=github**
