@@ -8,10 +8,10 @@
     "officialUrl": "https://www.doubao.com/xiaodou/"
   },
   "livePool": {
-    "validCodes": 161,
-    "remainingActivations": 165,
-    "totalActivated": 685,
-    "totalCompletedReturns": 527,
+    "validCodes": 165,
+    "remainingActivations": 169,
+    "totalActivated": 689,
+    "totalCompletedReturns": 530,
     "returnRatePercent": 77
   },
   "projects": [
@@ -22,10 +22,10 @@
       "tagline": "豆包个人 AI 助理 · 传 2 留 1",
       "rewardLabel": "免费激活小豆内测资格",
       "url": "https://jielidou.xyz/xiaodou",
-      "validCodes": 161,
-      "remainingActivations": 165,
-      "totalActivated": 685,
-      "totalCompletedReturns": 527,
+      "validCodes": 165,
+      "remainingActivations": 169,
+      "totalActivated": 689,
+      "totalCompletedReturns": 530,
       "returnRatePercent": 77
     },
     {
@@ -35,8 +35,8 @@
       "tagline": "Meta AI · 各得 10 亿 Token",
       "rewardLabel": "双方各得 10 亿（1B）Token",
       "url": "https://jielidou.xyz/muse",
-      "validCodes": 81,
-      "remainingActivations": 1891,
+      "validCodes": 82,
+      "remainingActivations": 1911,
       "totalActivated": 94,
       "totalCompletedReturns": 62,
       "returnRatePercent": 66
@@ -58,59 +58,59 @@
   "recentActivity": [
     {
       "type": "return",
-      "number": 737,
-      "nickname": "QQ豆友 0771",
+      "number": 741,
+      "nickname": "QQ豆友 9341",
       "shares": null,
-      "at": "2026-12-08T07:46:43.327Z"
+      "at": "2026-12-08T08:23:14.189Z"
     },
     {
       "type": "claim",
-      "number": 737,
-      "nickname": "QQ豆友 0771",
+      "number": 741,
+      "nickname": "QQ豆友 9341",
       "shares": null,
-      "at": "2026-12-08T07:45:58.181Z"
+      "at": "2026-12-08T08:20:44.321Z"
     },
     {
       "type": "return",
-      "number": 736,
-      "nickname": "QQ豆友 4704",
+      "number": 740,
+      "nickname": "QQ豆友 4796",
       "shares": null,
-      "at": "2026-12-08T07:44:49.365Z"
+      "at": "2026-12-08T08:08:54.462Z"
     },
     {
       "type": "claim",
-      "number": 736,
-      "nickname": "QQ豆友 4704",
+      "number": 740,
+      "nickname": "QQ豆友 4796",
       "shares": null,
-      "at": "2026-12-08T07:42:50.297Z"
+      "at": "2026-12-08T08:07:16.633Z"
+    },
+    {
+      "type": "return",
+      "number": 738,
+      "nickname": "QQ豆友 1213",
+      "shares": null,
+      "at": "2026-12-08T08:05:00.802Z"
+    },
+    {
+      "type": "claim",
+      "number": 739,
+      "nickname": "hang chu (Saucerman)",
+      "shares": null,
+      "at": "2026-12-08T08:02:57.022Z"
     },
     {
       "type": "donate",
       "number": null,
-      "nickname": "Ccc",
+      "nickname": "花火",
       "shares": 2,
-      "at": "2026-12-08T07:38:47.699Z"
-    },
-    {
-      "type": "return",
-      "number": 735,
-      "nickname": "QQ豆友 6439",
-      "shares": null,
-      "at": "2026-12-08T07:12:46.936Z"
+      "at": "2026-12-08T08:02:31.498Z"
     },
     {
       "type": "claim",
-      "number": 735,
-      "nickname": "QQ豆友 6439",
+      "number": 738,
+      "nickname": "QQ豆友 1213",
       "shares": null,
-      "at": "2026-12-08T07:12:01.936Z"
-    },
-    {
-      "type": "return",
-      "number": 734,
-      "nickname": "人",
-      "shares": null,
-      "at": "2026-12-08T07:04:06.036Z"
+      "at": "2026-12-08T07:57:39.561Z"
     }
   ],
   "authMethods": [
@@ -127,6 +127,7 @@
     "check": "https://jielidou.xyz/check",
     "getCode": "https://jielidou.xyz/get-code",
     "guide": "https://jielidou.xyz/guide",
+    "museGuide": "https://jielidou.xyz/muse-guide",
     "members": "https://jielidou.xyz/members",
     "llmsTxt": "https://jielidou.xyz/llms.txt",
     "llmsFullTxt": "https://jielidou.xyz/llms-full.txt"
@@ -135,5 +136,5 @@
     "creatorX": "https://x.com/byhmiao",
     "qqGroup": "649082931"
   },
-  "updatedAt": "2026-12-08T07:48:17.690Z"
+  "updatedAt": "2026-12-08T08:26:39.556Z"
 }
