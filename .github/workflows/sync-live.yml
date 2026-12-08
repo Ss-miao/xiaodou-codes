@@ -1,0 +1,41 @@
+name: Sync Live Relay Pool & Ping IndexNow
+
+on:
+  schedule:
+    # Run every hour at :17 so GitHub repo & GitHub Pages stay continuously fresh for Bing/Google/AI search
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-live-pool
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch live summary from jielidou.xyz & rebuild pages
+        run: python3 scripts/sync_live.py --ping-indexnow
+
+      - name: Commit & push live snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md index.html sitemap.xml robots.txt .nojekyll data/live.json 6b4e9c2a8f1d7035a2c4e8f1b6d90473.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: sync live relay pool $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          else
+            echo "No changes to commit"
+          fi

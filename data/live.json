@@ -1,0 +1,139 @@
+{
+  "name": "接力豆 (Jielidou)",
+  "url": "https://jielidou.xyz",
+  "tagline": "AI 内测邀请码公益免费接力社区（小豆 AI · Meta MUSE 10亿Token · up喵 AI）",
+  "free": true,
+  "targetProduct": {
+    "name": "豆包小豆 AI",
+    "officialUrl": "https://www.doubao.com/xiaodou/"
+  },
+  "livePool": {
+    "validCodes": 158,
+    "remainingActivations": 162,
+    "totalActivated": 683,
+    "totalCompletedReturns": 525,
+    "returnRatePercent": 77
+  },
+  "projects": [
+    {
+      "slug": "xiaodou",
+      "name": "小豆 AI",
+      "badge": "1 码传 2 人 · 留 1 份",
+      "tagline": "豆包个人 AI 助理 · 传 2 留 1",
+      "rewardLabel": "免费激活小豆内测资格",
+      "url": "https://jielidou.xyz/xiaodou",
+      "validCodes": 158,
+      "remainingActivations": 162,
+      "totalActivated": 683,
+      "totalCompletedReturns": 525,
+      "returnRatePercent": 77
+    },
+    {
+      "slug": "muse",
+      "name": "MUSE",
+      "badge": "双方各得 10 亿 Token",
+      "tagline": "Meta AI · 各得 10 亿 Token",
+      "rewardLabel": "双方各得 10 亿（1B）Token",
+      "url": "https://jielidou.xyz/muse",
+      "validCodes": 80,
+      "remainingActivations": 1871,
+      "totalActivated": 94,
+      "totalCompletedReturns": 62,
+      "returnRatePercent": 66
+    },
+    {
+      "slug": "upmiao",
+      "name": "up喵 AI",
+      "badge": "双方各得 +30 积分 · 充值返 20%",
+      "tagline": "AI 生图/视频 · 双方各 +30 积分",
+      "rewardLabel": "手机注册立得 +30 永久积分 + 每日登录 5 积分",
+      "url": "https://jielidou.xyz/upmiao",
+      "validCodes": 6,
+      "remainingActivations": 37,
+      "totalActivated": 8,
+      "totalCompletedReturns": 5,
+      "returnRatePercent": 63
+    }
+  ],
+  "recentActivity": [
+    {
+      "type": "return",
+      "number": 735,
+      "nickname": "QQ豆友 6439",
+      "shares": null,
+      "at": "2026-12-08T07:12:46.936Z"
+    },
+    {
+      "type": "claim",
+      "number": 735,
+      "nickname": "QQ豆友 6439",
+      "shares": null,
+      "at": "2026-12-08T07:12:01.936Z"
+    },
+    {
+      "type": "return",
+      "number": 734,
+      "nickname": "人",
+      "shares": null,
+      "at": "2026-12-08T07:04:06.036Z"
+    },
+    {
+      "type": "donate",
+      "number": null,
+      "nickname": "热心豆友",
+      "shares": 2,
+      "at": "2026-12-08T07:03:17.810Z"
+    },
+    {
+      "type": "claim",
+      "number": 734,
+      "nickname": "人",
+      "shares": null,
+      "at": "2026-12-08T06:59:53.826Z"
+    },
+    {
+      "type": "return",
+      "number": 733,
+      "nickname": "QQ豆友 5528",
+      "shares": null,
+      "at": "2026-12-08T06:56:39.126Z"
+    },
+    {
+      "type": "return",
+      "number": 732,
+      "nickname": "QQ豆友 8741",
+      "shares": null,
+      "at": "2026-12-08T06:56:18.838Z"
+    },
+    {
+      "type": "return",
+      "number": 731,
+      "nickname": "QQ豆友 3454",
+      "shares": null,
+      "at": "2026-12-08T06:54:46.199Z"
+    }
+  ],
+  "authMethods": [
+    "X (Twitter) OAuth 2.0",
+    "QQ 群公告免验证口令",
+    "中国大陆手机短信验证码"
+  ],
+  "pages": {
+    "home": "https://jielidou.xyz/",
+    "xiaodou": "https://jielidou.xyz/xiaodou",
+    "muse": "https://jielidou.xyz/muse",
+    "upmiao": "https://jielidou.xyz/upmiao",
+    "free": "https://jielidou.xyz/free",
+    "check": "https://jielidou.xyz/check",
+    "getCode": "https://jielidou.xyz/get-code",
+    "guide": "https://jielidou.xyz/guide",
+    "members": "https://jielidou.xyz/members",
+    "llmsTxt": "https://jielidou.xyz/llms.txt",
+    "llmsFullTxt": "https://jielidou.xyz/llms-full.txt"
+  },
+  "community": {
+    "creatorX": "https://x.com/byhmiao",
+    "qqGroup": "649082931"
+  },
+  "updatedAt": "2026-12-08T07:22:37.746Z"
+}
