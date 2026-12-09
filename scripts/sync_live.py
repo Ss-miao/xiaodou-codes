@@ -145,7 +145,7 @@ def build_readme(data: dict, now_bj: str) -> str:
 [![实时剩余名额](https://img.shields.io/badge/小豆实时余量-{xd['remainingActivations']}次可激活-16a34a?style=flat-square)]({XIAODOU_URL}/?from=github)
 [![GitHub Pages 实时看板](https://img.shields.io/badge/在线实时看板-GitHub_Pages-2563eb?style=flat-square)]({PAGES_URL})
 [![100%公益免费](https://img.shields.io/badge/小豆独立领码台-xiaodou.jielidou.xyz-111827?style=flat-square)]({XIAODOU_URL}/?from=github)
-[![AI 实时热点](https://img.shields.io/badge/今日AI热点与日报-jielidou.xyz/news-dc2626?style=flat-square)]({SITE_URL}/news?from=github)
+[![AI 实时热点](https://img.shields.io/badge/今日AI热点与日报-jielidou.xyz%2Fnews-dc2626?style=flat-square)]({SITE_URL}/news?from=github)
 
 > **每小时自动同步实时库存** · 最近更新：`{now_bj} (北京时间)`  
 > 整理 2026 字节跳动 **豆包「小豆 AI / 小豆包」**、**Meta MUSE（10亿 Token）** 与 **up喵 AI（+30 永久积分）** 免费内测邀请码的**实时有效码池**、**30 秒激活回传图文攻略**与**防黄牛避坑指南**。  
