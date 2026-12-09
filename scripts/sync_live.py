@@ -161,8 +161,8 @@ def build_readme(data: dict, now_bj: str) -> str:
 | :--- | :---: | :---: | :---: | :---: |
 {proj_table}
 
-- **实用 AI 补给与资讯**：[AI 实时热点与每日日报]({SITE_URL}/news?from=github) · [30 项大厂免费算力清单（约 ¥2,766）]({SITE_URL}/free?from=github) · [Codex / Claude 额度重置监控]({SITE_URL}/resets?from=github) · [Claude / GPT 出口 IP 防封检测]({SITE_URL}/check?from=github)
-- **AI 会员协助 & 1 对 1 私教**：[ChatGPT Plus / Claude / Gemini 独享订阅与私教]({SITE_URL}/pro?from=github)（微信 `_77551`）
+- **AI 工具箱与实用补给**：[AI 工具箱一站聚合]({SITE_URL}/tools?from=github) · [AI 实时热点与每日日报]({SITE_URL}/news?from=github) · [30 项大厂免费算力（约 ¥2,766）]({SITE_URL}/free?from=github) · [Codex / Claude 重置监控]({SITE_URL}/resets?from=github) · [出口 IP 防封检测]({SITE_URL}/check?from=github)
+- **AI 会员 · ¥19.99 远程代装 · 1 对 1 私教**：[ChatGPT / Claude / Gemini 独享订阅 & ¥19.99 远程代安装（Codex / Antigravity / Claude）]({SITE_URL}/pro?from=github)（微信 `_77551`）
 - **AI 前线互助 QQ 群**：`{qq_group}`（群公告可领免验证登录口令，遇失效支持人工补码）
 
 ### 最近实况接力动态（匿名脱敏）
