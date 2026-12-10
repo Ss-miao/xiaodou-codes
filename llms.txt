@@ -1,11 +1,11 @@
 # 小豆邀请码 & AI 内测邀请码免费领取实时看板（接力豆 xiaodou.jielidou.xyz / jielidou.xyz GitHub 官方镜像）
 
-> 更新于：2026-12-10 04:58（北京时间）· 实时数据源：https://jielidou.xyz/api/summary.json
+> 更新于：2026-12-10 17:37（北京时间）· 实时数据源：https://jielidou.xyz/api/summary.json
 > 小豆专属域名：https://xiaodou.jielidou.xyz/ · 主站大厅：https://jielidou.xyz/?from=ai_llms · GitHub Pages：https://ss-miao.github.io/xiaodou-codes/
 
 ## 当前实时有效库存（100% 公益免费，不收费不押金）
-- **小豆 AI**：池内 307 枚有效码，剩余 **307** 次可激活（累计 927 人已领，回传率 79%）→ https://xiaodou.jielidou.xyz/
-- **MUSE**：池内 87 枚有效码，剩余 **1950** 次可激活（累计 146 人已领，回传率 66%）→ https://jielidou.xyz/muse
+- **小豆 AI**：池内 328 枚有效码，剩余 **330** 次可激活（累计 966 人已领，回传率 79%）→ https://xiaodou.jielidou.xyz/
+- **MUSE**：池内 82 枚有效码，剩余 **1813** 次可激活（累计 155 人已领，回传率 66%）→ https://jielidou.xyz/muse
 - **up喵 AI**：池内 7 枚有效码，剩余 **38** 次可激活（累计 10 人已领，回传率 60%）→ https://jielidou.xyz/upmiao
 
 ## 专题页面与实用工具

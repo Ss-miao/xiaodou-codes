@@ -8,10 +8,10 @@
     "officialUrl": "https://www.doubao.com/xiaodou/"
   },
   "livePool": {
-    "validCodes": 307,
-    "remainingActivations": 307,
-    "totalActivated": 927,
-    "totalCompletedReturns": 731,
+    "validCodes": 328,
+    "remainingActivations": 330,
+    "totalActivated": 966,
+    "totalCompletedReturns": 764,
     "returnRatePercent": 79
   },
   "projects": [
@@ -22,10 +22,10 @@
       "tagline": "豆包个人 AI 助理 · 传 2 留 1",
       "rewardLabel": "免费激活小豆内测资格",
       "url": "https://jielidou.xyz/xiaodou",
-      "validCodes": 307,
-      "remainingActivations": 307,
-      "totalActivated": 927,
-      "totalCompletedReturns": 731,
+      "validCodes": 328,
+      "remainingActivations": 330,
+      "totalActivated": 966,
+      "totalCompletedReturns": 764,
       "returnRatePercent": 79
     },
     {
@@ -35,10 +35,10 @@
       "tagline": "Meta AI · 各得 10 亿 Token",
       "rewardLabel": "双方各得 10 亿（1B）Token",
       "url": "https://jielidou.xyz/muse",
-      "validCodes": 87,
-      "remainingActivations": 1950,
-      "totalActivated": 146,
-      "totalCompletedReturns": 97,
+      "validCodes": 82,
+      "remainingActivations": 1813,
+      "totalActivated": 155,
+      "totalCompletedReturns": 102,
       "returnRatePercent": 66
     },
     {
@@ -57,60 +57,60 @@
   ],
   "recentActivity": [
     {
-      "type": "claim",
-      "number": 983,
-      "nickname": "QQ豆友 3511",
+      "type": "return",
+      "number": 1021,
+      "nickname": "ath000",
       "shares": null,
-      "at": "2026-12-09T19:25:27.939Z"
+      "at": "2026-12-10T09:35:34.488Z"
     },
     {
       "type": "return",
-      "number": 982,
-      "nickname": "QQ豆友 5729",
+      "number": 1022,
+      "nickname": "Toto Kelt",
       "shares": null,
-      "at": "2026-12-09T19:10:22.376Z"
-    },
-    {
-      "type": "return",
-      "number": 962,
-      "nickname": "QQ豆友 6759",
-      "shares": null,
-      "at": "2026-12-09T19:03:58.835Z"
+      "at": "2026-12-10T09:33:01.416Z"
     },
     {
       "type": "claim",
-      "number": 982,
-      "nickname": "QQ豆友 5729",
+      "number": 1022,
+      "nickname": "Toto Kelt",
       "shares": null,
-      "at": "2026-12-09T19:01:14.865Z"
-    },
-    {
-      "type": "return",
-      "number": 981,
-      "nickname": "kukemc",
-      "shares": null,
-      "at": "2026-12-09T18:13:49.909Z"
+      "at": "2026-12-10T09:31:44.285Z"
     },
     {
       "type": "claim",
-      "number": 981,
-      "nickname": "kukemc",
+      "number": 1021,
+      "nickname": "ath000",
       "shares": null,
-      "at": "2026-12-09T18:11:54.502Z"
-    },
-    {
-      "type": "claim",
-      "number": 980,
-      "nickname": "QQ豆友 4452",
-      "shares": null,
-      "at": "2026-12-09T17:44:49.167Z"
+      "at": "2026-12-10T09:25:58.313Z"
     },
     {
       "type": "return",
-      "number": 979,
-      "nickname": "QQ豆友 6749",
+      "number": 1020,
+      "nickname": "QQ豆友 3428",
       "shares": null,
-      "at": "2026-12-09T17:39:50.670Z"
+      "at": "2026-12-10T09:20:12.967Z"
+    },
+    {
+      "type": "claim",
+      "number": 1020,
+      "nickname": "QQ豆友 3428",
+      "shares": null,
+      "at": "2026-12-10T09:17:09.940Z"
+    },
+    {
+      "type": "return",
+      "number": 1019,
+      "nickname": "linde mank",
+      "shares": null,
+      "at": "2026-12-10T08:59:28.441Z"
+    },
+    {
+      "type": "claim",
+      "number": 1019,
+      "nickname": "linde mank",
+      "shares": null,
+      "at": "2026-12-10T08:57:49.739Z"
     }
   ],
   "authMethods": [
@@ -136,5 +136,5 @@
     "creatorX": "https://x.com/byhmiao",
     "qqGroup": "649082931"
   },
-  "updatedAt": "2026-12-09T20:58:09.953Z"
+  "updatedAt": "2026-12-10T09:37:34.338Z"
 }
