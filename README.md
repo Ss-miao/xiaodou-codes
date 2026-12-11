@@ -1,11 +1,11 @@
-# 小豆邀请码今日最新（12月11日更新）· 实时有效码池（接力豆 xiaodou.jielidou.xyz）
+# 小豆邀请码今日最新（12月12日更新）· 实时有效码池（接力豆 xiaodou.jielidou.xyz）
 
-[![实时剩余名额](https://img.shields.io/badge/小豆实时余量-351次可激活-16a34a?style=flat-square)](https://xiaodou.jielidou.xyz/?from=github)
+[![实时剩余名额](https://img.shields.io/badge/小豆实时余量-388次可激活-16a34a?style=flat-square)](https://xiaodou.jielidou.xyz/?from=github)
 [![GitHub Pages 实时看板](https://img.shields.io/badge/在线实时看板-GitHub_Pages-2563eb?style=flat-square)](https://ss-miao.github.io/xiaodou-codes/)
 [![100%公益免费](https://img.shields.io/badge/小豆独立领码台-xiaodou.jielidou.xyz-111827?style=flat-square)](https://xiaodou.jielidou.xyz/?from=github)
 [![AI 实时热点](https://img.shields.io/badge/今日AI热点与日报-jielidou.xyz%2Fnews-dc2626?style=flat-square)](https://jielidou.xyz/news?from=github)
 
-> **每小时自动同步实时库存** · 最近更新：`2026-12-11 11:27 (北京时间)`  
+> **每小时自动同步实时库存** · 最近更新：`2026-12-12 04:53 (北京时间)`  
 > 整理 2026 字节跳动 **豆包「小豆 AI / 小豆包」**、**Meta MUSE（10亿 Token）** 与 **up喵 AI（+30 永久积分）** 免费内测邀请码的**实时有效码池**、**30 秒激活回传图文攻略**与**防黄牛避坑指南**。  
 > 小豆独立领码台（推荐直达）：👉 **https://xiaodou.jielidou.xyz/**  
 > 在线实时看板（GitHub Pages）：👉 **https://ss-miao.github.io/xiaodou-codes/**  
@@ -17,21 +17,21 @@
 
 | 接力专区 | 实时库存状态 | 池内有效码 | 累计数据与健康度 | 免费直达入口 |
 | :--- | :---: | :---: | :---: | :---: |
-| **小豆 AI**（1 码传 2 人 · 留 1 份） | 🟢 余 **351** 次 | 350 枚有效 | 1025 人已领 · 78% 回传 | [立即免费领码 ›](https://xiaodou.jielidou.xyz/?from=github) |
-| **MUSE**（双方各得 10 亿 Token） | 🟢 余 **1661** 次 | 74 枚有效 | 163 人已领 · 66% 回传 | [立即免费领码 ›](https://jielidou.xyz/muse?from=github) |
-| **up喵 AI**（双方各得 +30 积分 · 充值返 20%） | 🟢 余 **40** 次 | 8 枚有效 | 11 人已领 · 64% 回传 | [立即免费领码 ›](https://jielidou.xyz/upmiao?from=github) |
+| **小豆 AI**（1 码传 2 人 · 留 1 份） | 🟢 余 **388** 次 | 387 枚有效 | 1062 人已领 · 79% 回传 | [立即免费领码 ›](https://xiaodou.jielidou.xyz/?from=github) |
+| **MUSE**（双方各得 10 亿 Token） | 🟢 余 **1300** 次 | 57 枚有效 | 176 人已领 · 68% 回传 | [立即免费领码 ›](https://jielidou.xyz/muse?from=github) |
+| **up喵 AI**（双方各得 +30 积分 · 充值返 20%） | 🟢 余 **41** 次 | 9 枚有效 | 13 人已领 · 62% 回传 | [立即免费领码 ›](https://jielidou.xyz/upmiao?from=github) |
 
 - **AI 工具箱与实用补给**：[AI 工具箱一站聚合](https://jielidou.xyz/tools?from=github) · [AI 实时热点与每日日报](https://jielidou.xyz/news?from=github) · [30 项大厂免费算力（约 ¥2,766）](https://jielidou.xyz/free?from=github) · [Codex / Claude 重置监控](https://jielidou.xyz/resets?from=github) · [出口 IP 防封检测](https://jielidou.xyz/check?from=github)
 - **AI 会员 · ¥19.99 远程代装 · 1 对 1 私教**：[ChatGPT / Claude / Gemini 独享订阅 & ¥19.99 远程代安装（Codex / Antigravity / Claude）](https://jielidou.xyz/pro?from=github)（微信 `_77551`）
 - **AI 前线互助 QQ 群**：`649082931`（群公告可领免验证登录口令，遇失效支持人工补码）
 
 ### 最近实况接力动态（匿名脱敏）
-- `12-11 11:24` **[回传新码]** QQ豆友 4753 完成激活并回传新码入池（#1083）
-- `12-11 11:22` **[领取成功]** QQ豆友 4753 领取了 #1083 独享邀请码
-- `12-11 11:18` **[领取成功]** QQ豆友 1982 领取了 #1082 独享邀请码
-- `12-11 11:12` **[热心捐码]** 东* 捐赠新码入池（+2 次激活名额）
-- `12-11 11:07` **[回传新码]** kk*** 完成激活并回传新码入池（#1080）
-- `12-11 11:06` **[领取成功]** QQ豆友 9546 领取了 #1081 独享邀请码
+- `12-12 03:59` **[回传新码]** 就算*** 完成激活并回传新码入池（#1119）
+- `12-12 03:58` **[领取成功]** 就算*** 领取了 #1119 独享邀请码
+- `12-12 03:09` **[回传新码]** 不是***旭 完成激活并回传新码入池（#1118）
+- `12-12 03:07` **[领取成功]** 不是***旭 领取了 #1118 独享邀请码
+- `12-12 02:58` **[回传新码]** Bi***n 完成激活并回传新码入池（#1117）
+- `12-12 02:57` **[领取成功]** Bi***n 领取了 #1117 独享邀请码
 
 ---
 
@@ -53,7 +53,7 @@
 ## 三、3 步免费领取 & 激活小豆 AI（30 秒回传教程）
 
 1. **打开接力豆小豆专台**：访问 **[https://xiaodou.jielidou.xyz/](https://xiaodou.jielidou.xyz/?from=github)**，使用 **X (Twitter) 账号**、**QQ 群公告口令** 或 **手机号验证码** 轻量登录（绝不索要豆包/小豆账号密码）。
-2. **免费领取 6 位有效邀请码**：勾选公益互助契约，系统立刻从当前 `350` 枚有效码中分配 1 枚独享 6 位码。
+2. **免费领取 6 位有效邀请码**：勾选公益互助契约，系统立刻从当前 `387` 枚有效码中分配 1 枚独享 6 位码。
 3. **在小豆 App 内激活并 30 秒回传新码**：
    - 打开 **「小豆」App**（注意：需在小豆 App 内输入，不要在普通豆包网页端填写），输入 6 位码完成激活；
    - 激活后点击小豆主界面顶部居中 **「豆包」头像** → 右上角 **「设置 ⚙」** → **「邀请好友体验小豆」**；
