@@ -8,10 +8,10 @@
     "officialUrl": "https://www.doubao.com/xiaodou/"
   },
   "livePool": {
-    "validCodes": 387,
-    "remainingActivations": 388,
-    "totalActivated": 1062,
-    "totalCompletedReturns": 839,
+    "validCodes": 428,
+    "remainingActivations": 430,
+    "totalActivated": 1123,
+    "totalCompletedReturns": 891,
     "returnRatePercent": 79
   },
   "projects": [
@@ -22,10 +22,10 @@
       "tagline": "豆包个人 AI 助理 · 传 2 留 1",
       "rewardLabel": "免费激活小豆内测资格",
       "url": "https://jielidou.xyz/xiaodou",
-      "validCodes": 387,
-      "remainingActivations": 388,
-      "totalActivated": 1062,
-      "totalCompletedReturns": 839,
+      "validCodes": 428,
+      "remainingActivations": 430,
+      "totalActivated": 1123,
+      "totalCompletedReturns": 891,
       "returnRatePercent": 79
     },
     {
@@ -35,11 +35,11 @@
       "tagline": "Meta AI · 各得 10 亿 Token",
       "rewardLabel": "双方各得 10 亿（1B）Token",
       "url": "https://jielidou.xyz/muse",
-      "validCodes": 57,
-      "remainingActivations": 1300,
-      "totalActivated": 176,
-      "totalCompletedReturns": 120,
-      "returnRatePercent": 68
+      "validCodes": 52,
+      "remainingActivations": 1151,
+      "totalActivated": 188,
+      "totalCompletedReturns": 130,
+      "returnRatePercent": 69
     },
     {
       "slug": "upmiao",
@@ -48,69 +48,69 @@
       "tagline": "AI 生图/视频 · 双方各 +30 积分",
       "rewardLabel": "手机注册立得 +30 永久积分 + 每日登录 5 积分",
       "url": "https://jielidou.xyz/upmiao",
-      "validCodes": 9,
-      "remainingActivations": 41,
-      "totalActivated": 13,
+      "validCodes": 11,
+      "remainingActivations": 45,
+      "totalActivated": 14,
       "totalCompletedReturns": 8,
-      "returnRatePercent": 62
+      "returnRatePercent": 57
     }
   ],
   "recentActivity": [
     {
-      "type": "return",
-      "number": 1119,
-      "nickname": "就算了",
-      "shares": null,
-      "at": "2026-12-11T19:59:29.389Z"
-    },
-    {
       "type": "claim",
-      "number": 1119,
-      "nickname": "就算了",
+      "number": 1182,
+      "nickname": "QQ豆友 4974",
       "shares": null,
-      "at": "2026-12-11T19:58:07.970Z"
+      "at": "2026-12-12T10:46:40.413Z"
     },
     {
       "type": "return",
-      "number": 1118,
-      "nickname": "不是韩嘉旭",
+      "number": 1181,
+      "nickname": "0000x1x9",
       "shares": null,
-      "at": "2026-12-11T19:09:24.531Z"
+      "at": "2026-12-12T10:46:07.296Z"
     },
     {
       "type": "claim",
-      "number": 1118,
-      "nickname": "不是韩嘉旭",
+      "number": 1181,
+      "nickname": "0000x1x9",
       "shares": null,
-      "at": "2026-12-11T19:07:06.980Z"
+      "at": "2026-12-12T10:45:32.896Z"
     },
     {
       "type": "return",
-      "number": 1117,
-      "nickname": "Bianbian",
+      "number": 1180,
+      "nickname": "QQ豆友 5876",
       "shares": null,
-      "at": "2026-12-11T18:58:39.543Z"
+      "at": "2026-12-12T10:41:41.937Z"
     },
     {
       "type": "claim",
-      "number": 1117,
-      "nickname": "Bianbian",
+      "number": 1180,
+      "nickname": "QQ豆友 5876",
       "shares": null,
-      "at": "2026-12-11T18:57:45.766Z"
+      "at": "2026-12-12T10:40:05.348Z"
     },
     {
       "type": "return",
-      "number": 1116,
-      "nickname": "QQ豆友 8181",
+      "number": 1179,
+      "nickname": "沈闲",
       "shares": null,
-      "at": "2026-12-11T18:16:43.928Z"
+      "at": "2026-12-12T10:34:34.788Z"
     },
     {
       "type": "claim",
-      "number": 1116,
-      "nickname": "QQ豆友 8181",
+      "number": 1179,
+      "nickname": "沈闲",
       "shares": null,
-      "at": "2026-12-11T18:15:06.747Z"
+      "at": "2026-12-12T10:33:26.924Z"
+    },
+    {
+      "type": "return",
+      "number": 1178,
+      "nickname": "QQ豆友 0939",
+      "shares": null,
+      "at": "2026-12-12T10:30:45.737Z"
     }
   ],
   "authMethods": [
@@ -136,5 +136,5 @@
     "creatorX": "https://x.com/byhmiao",
     "qqGroup": "649082931"
   },
-  "updatedAt": "2026-12-11T20:53:21.950Z"
+  "updatedAt": "2026-12-12T11:06:19.238Z"
 }
