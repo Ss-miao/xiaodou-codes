@@ -8,10 +8,10 @@
     "officialUrl": "https://www.doubao.com/xiaodou/"
   },
   "livePool": {
-    "validCodes": 925,
-    "remainingActivations": 925,
-    "totalActivated": 1903,
-    "totalCompletedReturns": 1535,
+    "validCodes": 958,
+    "remainingActivations": 959,
+    "totalActivated": 1945,
+    "totalCompletedReturns": 1571,
     "returnRatePercent": 81
   },
   "projects": [
@@ -22,10 +22,10 @@
       "tagline": "豆包个人 AI 助理 · 传 2 留 1",
       "rewardLabel": "免费激活小豆内测资格",
       "url": "https://jielidou.xyz/xiaodou",
-      "validCodes": 925,
-      "remainingActivations": 925,
-      "totalActivated": 1903,
-      "totalCompletedReturns": 1535,
+      "validCodes": 958,
+      "remainingActivations": 959,
+      "totalActivated": 1945,
+      "totalCompletedReturns": 1571,
       "returnRatePercent": 81
     },
     {
@@ -35,11 +35,11 @@
       "tagline": "Meta AI · 各得 10 亿 Token",
       "rewardLabel": "双方各得 10 亿（1B）Token",
       "url": "https://jielidou.xyz/muse",
-      "validCodes": 163,
-      "remainingActivations": 365,
-      "totalActivated": 409,
-      "totalCompletedReturns": 295,
-      "returnRatePercent": 72
+      "validCodes": 180,
+      "remainingActivations": 403,
+      "totalActivated": 423,
+      "totalCompletedReturns": 302,
+      "returnRatePercent": 71
     },
     {
       "slug": "upmiao",
@@ -48,69 +48,69 @@
       "tagline": "AI 生图/视频 · 双方各 +30 积分",
       "rewardLabel": "手机注册立得 +30 永久积分 + 每日登录 5 积分",
       "url": "https://jielidou.xyz/upmiao",
-      "validCodes": 33,
-      "remainingActivations": 84,
-      "totalActivated": 35,
-      "totalCompletedReturns": 26,
+      "validCodes": 36,
+      "remainingActivations": 90,
+      "totalActivated": 38,
+      "totalCompletedReturns": 28,
       "returnRatePercent": 74
     }
   ],
   "recentActivity": [
     {
-      "type": "claim",
-      "number": 1971,
-      "nickname": "QQ豆友 8837",
+      "type": "return",
+      "number": 2014,
+      "nickname": "Llewyn",
       "shares": null,
-      "at": "2026-12-19T14:08:49.997Z"
+      "at": "2026-12-19T18:22:34.999Z"
+    },
+    {
+      "type": "claim",
+      "number": 2014,
+      "nickname": "Llewyn",
+      "shares": null,
+      "at": "2026-12-19T18:20:55.655Z"
     },
     {
       "type": "return",
-      "number": 1970,
-      "nickname": "QQ豆友 3906",
+      "number": 2013,
+      "nickname": "QQ豆友 8057",
       "shares": null,
-      "at": "2026-12-19T14:06:03.349Z"
+      "at": "2026-12-19T18:18:02.799Z"
     },
     {
       "type": "claim",
-      "number": 1970,
-      "nickname": "QQ豆友 3906",
+      "number": 2013,
+      "nickname": "QQ豆友 8057",
       "shares": null,
-      "at": "2026-12-19T14:04:10.861Z"
+      "at": "2026-12-19T18:17:06.190Z"
+    },
+    {
+      "type": "claim",
+      "number": 2012,
+      "nickname": "QQ豆友 5781",
+      "shares": null,
+      "at": "2026-12-19T18:03:30.984Z"
     },
     {
       "type": "return",
-      "number": 1969,
-      "nickname": "我了个大狒狒",
+      "number": 2011,
+      "nickname": "HmfH",
       "shares": null,
-      "at": "2026-12-19T14:02:37.313Z"
+      "at": "2026-12-19T17:53:21.303Z"
+    },
+    {
+      "type": "claim",
+      "number": 2011,
+      "nickname": "HmfH",
+      "shares": null,
+      "at": "2026-12-19T17:51:42.065Z"
     },
     {
       "type": "return",
-      "number": 1967,
-      "nickname": "QQ豆友 4920",
+      "number": 2010,
+      "nickname": "QQ豆友 5786",
       "shares": null,
-      "at": "2026-12-19T14:02:02.892Z"
-    },
-    {
-      "type": "claim",
-      "number": 1969,
-      "nickname": "我了个大狒狒",
-      "shares": null,
-      "at": "2026-12-19T14:01:30.892Z"
-    },
-    {
-      "type": "claim",
-      "number": 1968,
-      "nickname": "QQ豆友 9181",
-      "shares": null,
-      "at": "2026-12-19T14:00:52.724Z"
-    },
-    {
-      "type": "claim",
-      "number": 1967,
-      "nickname": "QQ豆友 4920",
-      "shares": null,
-      "at": "2026-12-19T14:00:45.259Z"
+      "at": "2026-12-19T17:49:11.059Z"
     }
   ],
   "authMethods": [
@@ -136,5 +136,5 @@
     "creatorX": "https://x.com/byhmiao",
     "qqGroup": "649082931"
   },
-  "updatedAt": "2026-12-19T14:10:39.518Z"
+  "updatedAt": "2026-12-19T18:25:18.776Z"
 }
