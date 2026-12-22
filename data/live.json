@@ -8,10 +8,10 @@
     "officialUrl": "https://www.doubao.com/xiaodou/"
   },
   "livePool": {
-    "validCodes": 1136,
-    "remainingActivations": 1137,
-    "totalActivated": 2233,
-    "totalCompletedReturns": 1810,
+    "validCodes": 1143,
+    "remainingActivations": 1145,
+    "totalActivated": 2243,
+    "totalCompletedReturns": 1820,
     "returnRatePercent": 81
   },
   "projects": [
@@ -22,10 +22,10 @@
       "tagline": "豆包个人 AI 助理 · 传 2 留 1",
       "rewardLabel": "免费激活小豆内测资格",
       "url": "https://jielidou.xyz/xiaodou",
-      "validCodes": 1136,
-      "remainingActivations": 1137,
-      "totalActivated": 2233,
-      "totalCompletedReturns": 1810,
+      "validCodes": 1143,
+      "remainingActivations": 1145,
+      "totalActivated": 2243,
+      "totalCompletedReturns": 1820,
       "returnRatePercent": 81
     },
     {
@@ -35,10 +35,10 @@
       "tagline": "Meta AI · 各得 10 亿 Token",
       "rewardLabel": "双方各得 10 亿（1B）Token",
       "url": "https://jielidou.xyz/muse",
-      "validCodes": 198,
-      "remainingActivations": 445,
-      "totalActivated": 536,
-      "totalCompletedReturns": 390,
+      "validCodes": 184,
+      "remainingActivations": 408,
+      "totalActivated": 538,
+      "totalCompletedReturns": 392,
       "returnRatePercent": 73
     },
     {
@@ -48,69 +48,69 @@
       "tagline": "AI 生图/视频 · 双方各 +30 积分",
       "rewardLabel": "手机注册立得 +30 永久积分 + 每日登录 5 积分",
       "url": "https://jielidou.xyz/upmiao",
-      "validCodes": 47,
-      "remainingActivations": 113,
-      "totalActivated": 48,
-      "totalCompletedReturns": 35,
-      "returnRatePercent": 73
+      "validCodes": 49,
+      "remainingActivations": 118,
+      "totalActivated": 49,
+      "totalCompletedReturns": 37,
+      "returnRatePercent": 76
     }
   ],
   "recentActivity": [
     {
       "type": "return",
-      "number": 2306,
-      "nickname": "QQ豆友 0576",
+      "number": 2316,
+      "nickname": "QQ豆友 8220",
       "shares": null,
-      "at": "2026-12-21T18:47:00.872Z"
-    },
-    {
-      "type": "claim",
-      "number": 2306,
-      "nickname": "QQ豆友 0576",
-      "shares": null,
-      "at": "2026-12-21T18:46:24.346Z"
+      "at": "2026-12-22T01:23:21.511Z"
     },
     {
       "type": "return",
-      "number": 2305,
-      "nickname": "QQ豆友 7998",
+      "number": 2315,
+      "nickname": "QQ豆友 9953",
       "shares": null,
-      "at": "2026-12-21T18:33:23.299Z"
+      "at": "2026-12-22T01:17:10.443Z"
     },
     {
       "type": "claim",
-      "number": 2305,
-      "nickname": "QQ豆友 7998",
+      "number": 2316,
+      "nickname": "QQ豆友 8220",
       "shares": null,
-      "at": "2026-12-21T18:32:31.231Z"
+      "at": "2026-12-22T01:16:53.475Z"
     },
     {
       "type": "claim",
-      "number": 2304,
-      "nickname": "QQ豆友 1163",
+      "number": 2315,
+      "nickname": "QQ豆友 9953",
       "shares": null,
-      "at": "2026-12-21T18:13:05.250Z"
+      "at": "2026-12-22T01:14:53.486Z"
     },
     {
       "type": "return",
-      "number": 2303,
-      "nickname": "脆薯老师",
+      "number": 2314,
+      "nickname": "QQ豆友 7296",
       "shares": null,
-      "at": "2026-12-21T17:13:41.834Z"
+      "at": "2026-12-22T01:08:05.889Z"
     },
     {
       "type": "claim",
-      "number": 2303,
-      "nickname": "脆薯老师",
+      "number": 2314,
+      "nickname": "QQ豆友 7296",
       "shares": null,
-      "at": "2026-12-21T17:12:31.854Z"
+      "at": "2026-12-22T01:07:19.408Z"
+    },
+    {
+      "type": "claim",
+      "number": 2313,
+      "nickname": "QQ豆友 1471",
+      "shares": null,
+      "at": "2026-12-22T00:33:45.060Z"
     },
     {
       "type": "return",
-      "number": 2302,
-      "nickname": "QQ豆友 2858",
+      "number": 2312,
+      "nickname": "Hellc",
       "shares": null,
-      "at": "2026-12-21T17:11:21.990Z"
+      "at": "2026-12-21T22:31:15.698Z"
     }
   ],
   "authMethods": [
@@ -136,5 +136,5 @@
     "creatorX": "https://x.com/byhmiao",
     "qqGroup": "649082931"
   },
-  "updatedAt": "2026-12-21T18:56:47.200Z"
+  "updatedAt": "2026-12-22T01:25:34.762Z"
 }
