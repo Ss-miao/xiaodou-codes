@@ -8,10 +8,10 @@
     "officialUrl": "https://www.doubao.com/xiaodou/"
   },
   "livePool": {
-    "validCodes": 1143,
-    "remainingActivations": 1145,
-    "totalActivated": 2243,
-    "totalCompletedReturns": 1820,
+    "validCodes": 1172,
+    "remainingActivations": 1173,
+    "totalActivated": 2286,
+    "totalCompletedReturns": 1855,
     "returnRatePercent": 81
   },
   "projects": [
@@ -22,10 +22,10 @@
       "tagline": "豆包个人 AI 助理 · 传 2 留 1",
       "rewardLabel": "免费激活小豆内测资格",
       "url": "https://jielidou.xyz/xiaodou",
-      "validCodes": 1143,
-      "remainingActivations": 1145,
-      "totalActivated": 2243,
-      "totalCompletedReturns": 1820,
+      "validCodes": 1172,
+      "remainingActivations": 1173,
+      "totalActivated": 2286,
+      "totalCompletedReturns": 1855,
       "returnRatePercent": 81
     },
     {
@@ -35,10 +35,10 @@
       "tagline": "Meta AI · 各得 10 亿 Token",
       "rewardLabel": "双方各得 10 亿（1B）Token",
       "url": "https://jielidou.xyz/muse",
-      "validCodes": 184,
-      "remainingActivations": 408,
-      "totalActivated": 538,
-      "totalCompletedReturns": 392,
+      "validCodes": 137,
+      "remainingActivations": 294,
+      "totalActivated": 549,
+      "totalCompletedReturns": 402,
       "returnRatePercent": 73
     },
     {
@@ -48,69 +48,69 @@
       "tagline": "AI 生图/视频 · 双方各 +30 积分",
       "rewardLabel": "手机注册立得 +30 永久积分 + 每日登录 5 积分",
       "url": "https://jielidou.xyz/upmiao",
-      "validCodes": 49,
-      "remainingActivations": 118,
-      "totalActivated": 49,
-      "totalCompletedReturns": 37,
-      "returnRatePercent": 76
+      "validCodes": 51,
+      "remainingActivations": 121,
+      "totalActivated": 52,
+      "totalCompletedReturns": 39,
+      "returnRatePercent": 75
     }
   ],
   "recentActivity": [
     {
       "type": "return",
-      "number": 2316,
-      "nickname": "QQ豆友 8220",
+      "number": 2362,
+      "nickname": "拟人化",
       "shares": null,
-      "at": "2026-12-22T01:23:21.511Z"
+      "at": "2026-12-22T08:43:57.359Z"
+    },
+    {
+      "type": "claim",
+      "number": 2362,
+      "nickname": "拟人化",
+      "shares": null,
+      "at": "2026-12-22T08:42:19.802Z"
     },
     {
       "type": "return",
-      "number": 2315,
-      "nickname": "QQ豆友 9953",
+      "number": 2361,
+      "nickname": "𝑳𝒖𝒄𝒊𝒂𝒏",
       "shares": null,
-      "at": "2026-12-22T01:17:10.443Z"
+      "at": "2026-12-22T08:40:03.165Z"
     },
     {
       "type": "claim",
-      "number": 2316,
-      "nickname": "QQ豆友 8220",
+      "number": 2361,
+      "nickname": "𝑳𝒖𝒄𝒊𝒂𝒏",
       "shares": null,
-      "at": "2026-12-22T01:16:53.475Z"
-    },
-    {
-      "type": "claim",
-      "number": 2315,
-      "nickname": "QQ豆友 9953",
-      "shares": null,
-      "at": "2026-12-22T01:14:53.486Z"
+      "at": "2026-12-22T08:37:20.640Z"
     },
     {
       "type": "return",
-      "number": 2314,
-      "nickname": "QQ豆友 7296",
+      "number": 2360,
+      "nickname": "QQ豆友 1984",
       "shares": null,
-      "at": "2026-12-22T01:08:05.889Z"
+      "at": "2026-12-22T08:23:10.839Z"
     },
     {
       "type": "claim",
-      "number": 2314,
-      "nickname": "QQ豆友 7296",
+      "number": 2360,
+      "nickname": "QQ豆友 1984",
       "shares": null,
-      "at": "2026-12-22T01:07:19.408Z"
+      "at": "2026-12-22T08:22:08.746Z"
     },
     {
       "type": "claim",
-      "number": 2313,
-      "nickname": "QQ豆友 1471",
+      "number": 2359,
+      "nickname": "QQ豆友 7414",
       "shares": null,
-      "at": "2026-12-22T00:33:45.060Z"
+      "at": "2026-12-22T08:19:54.329Z"
     },
     {
-      "type": "return",
-      "number": 2312,
-      "nickname": "Hellc",
-      "shares": null,
-      "at": "2026-12-21T22:31:15.698Z"
+      "type": "donate",
+      "number": null,
+      "nickname": "热心豆友",
+      "shares": 2,
+      "at": "2026-12-22T08:19:41.690Z"
     }
   ],
   "authMethods": [
@@ -136,5 +136,5 @@
     "creatorX": "https://x.com/byhmiao",
     "qqGroup": "649082931"
   },
-  "updatedAt": "2026-12-22T01:25:34.762Z"
+  "updatedAt": "2026-12-22T08:53:14.124Z"
 }
