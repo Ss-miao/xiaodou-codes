@@ -8,10 +8,10 @@
     "officialUrl": "https://www.doubao.com/xiaodou/"
   },
   "livePool": {
-    "validCodes": 1250,
-    "remainingActivations": 1251,
-    "totalActivated": 2435,
-    "totalCompletedReturns": 1971,
+    "validCodes": 1278,
+    "remainingActivations": 1279,
+    "totalActivated": 2487,
+    "totalCompletedReturns": 2012,
     "returnRatePercent": 81
   },
   "projects": [
@@ -22,10 +22,10 @@
       "tagline": "豆包个人 AI 助理 · 传 2 留 1",
       "rewardLabel": "免费激活小豆内测资格",
       "url": "https://jielidou.xyz/xiaodou",
-      "validCodes": 1250,
-      "remainingActivations": 1251,
-      "totalActivated": 2435,
-      "totalCompletedReturns": 1971,
+      "validCodes": 1278,
+      "remainingActivations": 1279,
+      "totalActivated": 2487,
+      "totalCompletedReturns": 2012,
       "returnRatePercent": 81
     },
     {
@@ -35,10 +35,10 @@
       "tagline": "Meta AI · 各得 10 亿 Token",
       "rewardLabel": "双方各得 10 亿（1B）Token",
       "url": "https://jielidou.xyz/muse",
-      "validCodes": 61,
-      "remainingActivations": 128,
-      "totalActivated": 584,
-      "totalCompletedReturns": 430,
+      "validCodes": 78,
+      "remainingActivations": 178,
+      "totalActivated": 592,
+      "totalCompletedReturns": 440,
       "returnRatePercent": 74
     },
     {
@@ -48,69 +48,69 @@
       "tagline": "AI 生图/视频 · 双方各 +30 积分",
       "rewardLabel": "手机注册立得 +30 永久积分 + 每日登录 5 积分",
       "url": "https://jielidou.xyz/upmiao",
-      "validCodes": 57,
-      "remainingActivations": 131,
-      "totalActivated": 58,
-      "totalCompletedReturns": 43,
-      "returnRatePercent": 74
+      "validCodes": 58,
+      "remainingActivations": 133,
+      "totalActivated": 59,
+      "totalCompletedReturns": 44,
+      "returnRatePercent": 75
     }
   ],
   "recentActivity": [
     {
       "type": "return",
-      "number": 2513,
-      "nickname": "Ride ql",
+      "number": 2566,
+      "nickname": "QQ豆友 5329",
       "shares": null,
-      "at": "2026-12-24T02:28:34.948Z"
+      "at": "2026-12-24T09:49:36.011Z"
     },
     {
       "type": "claim",
-      "number": 2513,
-      "nickname": "Ride ql",
+      "number": 2566,
+      "nickname": "QQ豆友 5329",
       "shares": null,
-      "at": "2026-12-24T02:27:40.706Z"
+      "at": "2026-12-24T09:48:09.926Z"
+    },
+    {
+      "type": "claim",
+      "number": 2565,
+      "nickname": "Tr",
+      "shares": null,
+      "at": "2026-12-24T09:38:42.121Z"
+    },
+    {
+      "type": "claim",
+      "number": 2564,
+      "nickname": "QQ豆友 9617",
+      "shares": null,
+      "at": "2026-12-24T09:37:13.084Z"
     },
     {
       "type": "return",
-      "number": 2512,
-      "nickname": "QQ豆友 8933",
+      "number": 2563,
+      "nickname": "z",
       "shares": null,
-      "at": "2026-12-24T02:19:04.353Z"
+      "at": "2026-12-24T09:34:48.105Z"
     },
     {
       "type": "claim",
-      "number": 2512,
-      "nickname": "QQ豆友 8933",
+      "number": 2563,
+      "nickname": "z",
       "shares": null,
-      "at": "2026-12-24T02:16:06.674Z"
+      "at": "2026-12-24T09:33:54.356Z"
     },
     {
-      "type": "donate",
-      "number": null,
-      "nickname": "QQ豆友 3972",
-      "shares": 2,
-      "at": "2026-12-24T02:03:19.965Z"
+      "type": "return",
+      "number": 2562,
+      "nickname": "QQ豆友 7823",
+      "shares": null,
+      "at": "2026-12-24T09:27:27.840Z"
     },
     {
       "type": "claim",
-      "number": 2511,
-      "nickname": "JamesChain",
+      "number": 2562,
+      "nickname": "QQ豆友 7823",
       "shares": null,
-      "at": "2026-12-24T02:01:48.857Z"
-    },
-    {
-      "type": "donate",
-      "number": null,
-      "nickname": "热心豆友",
-      "shares": 2,
-      "at": "2026-12-24T01:43:21.180Z"
-    },
-    {
-      "type": "donate",
-      "number": null,
-      "nickname": "热心豆友",
-      "shares": 2,
-      "at": "2026-12-24T01:42:07.128Z"
+      "at": "2026-12-24T09:25:23.304Z"
     }
   ],
   "authMethods": [
@@ -136,5 +136,5 @@
     "creatorX": "https://x.com/byhmiao",
     "qqGroup": "649082931"
   },
-  "updatedAt": "2026-12-24T02:38:23.244Z"
+  "updatedAt": "2026-12-24T10:22:35.722Z"
 }
