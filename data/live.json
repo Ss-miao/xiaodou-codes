@@ -8,10 +8,10 @@
     "officialUrl": "https://www.doubao.com/xiaodou/"
   },
   "livePool": {
-    "validCodes": 1389,
-    "remainingActivations": 1390,
-    "totalActivated": 2750,
-    "totalCompletedReturns": 2207,
+    "validCodes": 1391,
+    "remainingActivations": 1392,
+    "totalActivated": 2758,
+    "totalCompletedReturns": 2212,
     "returnRatePercent": 80
   },
   "projects": [
@@ -22,10 +22,10 @@
       "tagline": "豆包个人 AI 助理 · 传 2 留 1",
       "rewardLabel": "免费激活小豆内测资格",
       "url": "https://jielidou.xyz/xiaodou",
-      "validCodes": 1389,
-      "remainingActivations": 1390,
-      "totalActivated": 2750,
-      "totalCompletedReturns": 2207,
+      "validCodes": 1391,
+      "remainingActivations": 1392,
+      "totalActivated": 2758,
+      "totalCompletedReturns": 2212,
       "returnRatePercent": 80
     },
     {
@@ -35,10 +35,10 @@
       "tagline": "Meta AI · 各得 10 亿 Token",
       "rewardLabel": "双方各得 10 亿（1B）Token",
       "url": "https://jielidou.xyz/muse",
-      "validCodes": 104,
-      "remainingActivations": 241,
-      "totalActivated": 657,
-      "totalCompletedReturns": 494,
+      "validCodes": 101,
+      "remainingActivations": 234,
+      "totalActivated": 659,
+      "totalCompletedReturns": 497,
       "returnRatePercent": 75
     },
     {
@@ -58,59 +58,59 @@
   "recentActivity": [
     {
       "type": "return",
-      "number": 2834,
-      "nickname": "QQ豆友 3816",
+      "number": 2841,
+      "nickname": "QQ豆友 4282",
       "shares": null,
-      "at": "2026-12-26T20:00:20.937Z"
+      "at": "2026-12-27T00:43:51.973Z"
     },
     {
       "type": "claim",
-      "number": 2834,
-      "nickname": "QQ豆友 3816",
+      "number": 2841,
+      "nickname": "QQ豆友 4282",
       "shares": null,
-      "at": "2026-12-26T19:59:02.706Z"
+      "at": "2026-12-27T00:38:27.724Z"
     },
     {
       "type": "return",
-      "number": 2833,
-      "nickname": "QQ豆友 3509",
+      "number": 2840,
+      "nickname": "QQ豆友 5487",
       "shares": null,
-      "at": "2026-12-26T19:41:40.623Z"
+      "at": "2026-12-27T00:12:22.374Z"
     },
     {
       "type": "claim",
-      "number": 2833,
-      "nickname": "QQ豆友 3509",
+      "number": 2840,
+      "nickname": "QQ豆友 5487",
       "shares": null,
-      "at": "2026-12-26T19:40:53.510Z"
+      "at": "2026-12-27T00:11:42.017Z"
+    },
+    {
+      "type": "claim",
+      "number": 2839,
+      "nickname": "QQ豆友 0531",
+      "shares": null,
+      "at": "2026-12-27T00:03:46.959Z"
     },
     {
       "type": "return",
-      "number": 2832,
-      "nickname": "QQ豆友 7147",
+      "number": 2751,
+      "nickname": "1209598544",
       "shares": null,
-      "at": "2026-12-26T19:39:38.033Z"
+      "at": "2026-12-27T00:03:05.403Z"
     },
     {
       "type": "claim",
-      "number": 2832,
-      "nickname": "QQ豆友 7147",
+      "number": 2838,
+      "nickname": "QQ豆友 5346",
       "shares": null,
-      "at": "2026-12-26T19:34:25.775Z"
+      "at": "2026-12-27T00:02:17.925Z"
     },
     {
       "type": "return",
-      "number": 2831,
-      "nickname": "QQ豆友 7191",
+      "number": 2837,
+      "nickname": "QQ豆友 1231",
       "shares": null,
-      "at": "2026-12-26T19:30:53.458Z"
-    },
-    {
-      "type": "claim",
-      "number": 2831,
-      "nickname": "QQ豆友 7191",
-      "shares": null,
-      "at": "2026-12-26T19:29:35.030Z"
+      "at": "2026-12-26T22:22:47.172Z"
     }
   ],
   "authMethods": [
@@ -136,5 +136,5 @@
     "creatorX": "https://x.com/byhmiao",
     "qqGroup": "649082931"
   },
-  "updatedAt": "2026-12-26T20:53:27.989Z"
+  "updatedAt": "2026-12-27T00:48:15.483Z"
 }
