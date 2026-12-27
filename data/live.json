@@ -8,10 +8,10 @@
     "officialUrl": "https://www.doubao.com/xiaodou/"
   },
   "livePool": {
-    "validCodes": 1391,
-    "remainingActivations": 1392,
-    "totalActivated": 2758,
-    "totalCompletedReturns": 2212,
+    "validCodes": 1408,
+    "remainingActivations": 1409,
+    "totalActivated": 2799,
+    "totalCompletedReturns": 2247,
     "returnRatePercent": 80
   },
   "projects": [
@@ -22,10 +22,10 @@
       "tagline": "豆包个人 AI 助理 · 传 2 留 1",
       "rewardLabel": "免费激活小豆内测资格",
       "url": "https://jielidou.xyz/xiaodou",
-      "validCodes": 1391,
-      "remainingActivations": 1392,
-      "totalActivated": 2758,
-      "totalCompletedReturns": 2212,
+      "validCodes": 1408,
+      "remainingActivations": 1409,
+      "totalActivated": 2799,
+      "totalCompletedReturns": 2247,
       "returnRatePercent": 80
     },
     {
@@ -35,11 +35,11 @@
       "tagline": "Meta AI · 各得 10 亿 Token",
       "rewardLabel": "双方各得 10 亿（1B）Token",
       "url": "https://jielidou.xyz/muse",
-      "validCodes": 101,
-      "remainingActivations": 234,
-      "totalActivated": 659,
-      "totalCompletedReturns": 497,
-      "returnRatePercent": 75
+      "validCodes": 103,
+      "remainingActivations": 241,
+      "totalActivated": 667,
+      "totalCompletedReturns": 504,
+      "returnRatePercent": 76
     },
     {
       "slug": "upmiao",
@@ -48,69 +48,69 @@
       "tagline": "AI 生图/视频 · 双方各 +30 积分",
       "rewardLabel": "手机注册立得 +30 永久积分 + 每日登录 5 积分",
       "url": "https://jielidou.xyz/upmiao",
-      "validCodes": 61,
-      "remainingActivations": 139,
-      "totalActivated": 62,
-      "totalCompletedReturns": 47,
+      "validCodes": 62,
+      "remainingActivations": 141,
+      "totalActivated": 63,
+      "totalCompletedReturns": 48,
       "returnRatePercent": 76
     }
   ],
   "recentActivity": [
     {
       "type": "return",
-      "number": 2841,
-      "nickname": "QQ豆友 4282",
+      "number": 2884,
+      "nickname": "QQ豆友 3130",
       "shares": null,
-      "at": "2026-12-27T00:43:51.973Z"
+      "at": "2026-12-27T07:07:48.741Z"
     },
     {
       "type": "claim",
-      "number": 2841,
-      "nickname": "QQ豆友 4282",
+      "number": 2884,
+      "nickname": "QQ豆友 3130",
       "shares": null,
-      "at": "2026-12-27T00:38:27.724Z"
+      "at": "2026-12-27T07:06:52.044Z"
+    },
+    {
+      "type": "claim",
+      "number": 2883,
+      "nickname": "Leo Mark",
+      "shares": null,
+      "at": "2026-12-27T06:43:38.866Z"
     },
     {
       "type": "return",
-      "number": 2840,
-      "nickname": "QQ豆友 5487",
+      "number": 2882,
+      "nickname": "QQ豆友 7579",
       "shares": null,
-      "at": "2026-12-27T00:12:22.374Z"
-    },
-    {
-      "type": "claim",
-      "number": 2840,
-      "nickname": "QQ豆友 5487",
-      "shares": null,
-      "at": "2026-12-27T00:11:42.017Z"
-    },
-    {
-      "type": "claim",
-      "number": 2839,
-      "nickname": "QQ豆友 0531",
-      "shares": null,
-      "at": "2026-12-27T00:03:46.959Z"
+      "at": "2026-12-27T06:35:57.526Z"
     },
     {
       "type": "return",
-      "number": 2751,
-      "nickname": "1209598544",
+      "number": 2878,
+      "nickname": "QQ豆友 6915",
       "shares": null,
-      "at": "2026-12-27T00:03:05.403Z"
+      "at": "2026-12-27T06:24:35.176Z"
     },
     {
       "type": "claim",
-      "number": 2838,
-      "nickname": "QQ豆友 5346",
+      "number": 2882,
+      "nickname": "QQ豆友 7579",
       "shares": null,
-      "at": "2026-12-27T00:02:17.925Z"
+      "at": "2026-12-27T06:23:53.274Z"
     },
     {
       "type": "return",
-      "number": 2837,
-      "nickname": "QQ豆友 1231",
+      "number": 2881,
+      "nickname": "QQ豆友 9028",
       "shares": null,
-      "at": "2026-12-26T22:22:47.172Z"
+      "at": "2026-12-27T06:12:08.783Z"
+    },
+    {
+      "type": "claim",
+      "number": 2881,
+      "nickname": "QQ豆友 9028",
+      "shares": null,
+      "at": "2026-12-27T06:08:01.898Z"
     }
   ],
   "authMethods": [
@@ -136,5 +136,5 @@
     "creatorX": "https://x.com/byhmiao",
     "qqGroup": "649082931"
   },
-  "updatedAt": "2026-12-27T00:48:15.483Z"
+  "updatedAt": "2026-12-27T07:14:37.290Z"
 }
