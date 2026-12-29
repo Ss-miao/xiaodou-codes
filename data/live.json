@@ -8,10 +8,10 @@
     "officialUrl": "https://www.doubao.com/xiaodou/"
   },
   "livePool": {
-    "validCodes": 1623,
-    "remainingActivations": 1623,
-    "totalActivated": 3296,
-    "totalCompletedReturns": 2624,
+    "validCodes": 1632,
+    "remainingActivations": 1633,
+    "totalActivated": 3322,
+    "totalCompletedReturns": 2644,
     "returnRatePercent": 80
   },
   "projects": [
@@ -22,10 +22,10 @@
       "tagline": "豆包个人 AI 助理 · 传 2 留 1",
       "rewardLabel": "免费激活小豆内测资格",
       "url": "https://jielidou.xyz/xiaodou",
-      "validCodes": 1623,
-      "remainingActivations": 1623,
-      "totalActivated": 3296,
-      "totalCompletedReturns": 2624,
+      "validCodes": 1632,
+      "remainingActivations": 1633,
+      "totalActivated": 3322,
+      "totalCompletedReturns": 2644,
       "returnRatePercent": 80
     },
     {
@@ -35,10 +35,10 @@
       "tagline": "Meta AI · 各得 10 亿 Token",
       "rewardLabel": "双方各得 10 亿（1B）Token",
       "url": "https://jielidou.xyz/muse",
-      "validCodes": 325,
-      "remainingActivations": 825,
-      "totalActivated": 790,
-      "totalCompletedReturns": 597,
+      "validCodes": 337,
+      "remainingActivations": 861,
+      "totalActivated": 798,
+      "totalCompletedReturns": 604,
       "returnRatePercent": 76
     },
     {
@@ -48,69 +48,69 @@
       "tagline": "AI 生图/视频 · 双方各 +30 积分",
       "rewardLabel": "手机注册立得 +30 永久积分 + 每日登录 5 积分",
       "url": "https://jielidou.xyz/upmiao",
-      "validCodes": 69,
-      "remainingActivations": 154,
-      "totalActivated": 71,
-      "totalCompletedReturns": 54,
-      "returnRatePercent": 76
+      "validCodes": 70,
+      "remainingActivations": 155,
+      "totalActivated": 73,
+      "totalCompletedReturns": 55,
+      "returnRatePercent": 75
     }
   ],
   "recentActivity": [
     {
-      "type": "claim",
-      "number": 3396,
-      "nickname": "QQ豆友 5125",
+      "type": "return",
+      "number": 3422,
+      "nickname": "Achilles",
       "shares": null,
-      "at": "2026-12-29T17:40:07.914Z"
+      "at": "2026-12-29T23:36:32.114Z"
     },
     {
       "type": "claim",
-      "number": 3395,
-      "nickname": "DUNCAN",
+      "number": 3423,
+      "nickname": "QQ豆友 3612",
       "shares": null,
-      "at": "2026-12-29T17:27:47.725Z"
-    },
-    {
-      "type": "donate",
-      "number": null,
-      "nickname": "热心豆友",
-      "shares": 2,
-      "at": "2026-12-29T17:24:11.819Z"
+      "at": "2026-12-29T23:35:15.725Z"
     },
     {
       "type": "claim",
-      "number": 3394,
-      "nickname": "Ws",
+      "number": 3422,
+      "nickname": "Achilles",
       "shares": null,
-      "at": "2026-12-29T17:20:08.190Z"
+      "at": "2026-12-29T23:33:50.991Z"
     },
     {
       "type": "return",
-      "number": 3393,
-      "nickname": "Lilyan",
+      "number": 3421,
+      "nickname": "Tyy",
       "shares": null,
-      "at": "2026-12-29T17:18:37.155Z"
+      "at": "2026-12-29T23:09:49.552Z"
     },
     {
       "type": "claim",
-      "number": 3393,
-      "nickname": "Lilyan",
+      "number": 3421,
+      "nickname": "Tyy",
       "shares": null,
-      "at": "2026-12-29T17:16:50.930Z"
+      "at": "2026-12-29T23:04:17.326Z"
     },
     {
       "type": "return",
-      "number": 3392,
-      "nickname": "Aamu ye",
+      "number": 3420,
+      "nickname": "Leo",
       "shares": null,
-      "at": "2026-12-29T17:16:16.359Z"
+      "at": "2026-12-29T22:57:46.741Z"
     },
     {
       "type": "claim",
-      "number": 3392,
-      "nickname": "Aamu ye",
+      "number": 3420,
+      "nickname": "Leo",
       "shares": null,
-      "at": "2026-12-29T17:15:36.456Z"
+      "at": "2026-12-29T22:56:32.194Z"
+    },
+    {
+      "type": "return",
+      "number": 3419,
+      "nickname": "老公说要让我体验奥运会前三名的感觉 一下就把银金铜进我嘴里了",
+      "shares": null,
+      "at": "2026-12-29T22:37:45.068Z"
     }
   ],
   "authMethods": [
@@ -136,5 +136,5 @@
     "creatorX": "https://x.com/byhmiao",
     "qqGroup": "649082931"
   },
-  "updatedAt": "2026-12-29T18:00:07.975Z"
+  "updatedAt": "2026-12-29T23:37:55.626Z"
 }
