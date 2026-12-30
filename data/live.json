@@ -8,11 +8,11 @@
     "officialUrl": "https://www.doubao.com/xiaodou/"
   },
   "livePool": {
-    "validCodes": 1632,
-    "remainingActivations": 1633,
-    "totalActivated": 3322,
-    "totalCompletedReturns": 2644,
-    "returnRatePercent": 80
+    "validCodes": 1651,
+    "remainingActivations": 1652,
+    "totalActivated": 3447,
+    "totalCompletedReturns": 2718,
+    "returnRatePercent": 79
   },
   "projects": [
     {
@@ -22,11 +22,24 @@
       "tagline": "豆包个人 AI 助理 · 传 2 留 1",
       "rewardLabel": "免费激活小豆内测资格",
       "url": "https://jielidou.xyz/xiaodou",
-      "validCodes": 1632,
-      "remainingActivations": 1633,
-      "totalActivated": 3322,
-      "totalCompletedReturns": 2644,
-      "returnRatePercent": 80
+      "validCodes": 1651,
+      "remainingActivations": 1652,
+      "totalActivated": 3447,
+      "totalCompletedReturns": 2718,
+      "returnRatePercent": 79
+    },
+    {
+      "slug": "xiaoyuan",
+      "name": "小元 AI",
+      "badge": "1 码传 2 人 · 留 1 份",
+      "tagline": "1 码传 2 人 · 留 1 份给亲友 · 邀请制内测",
+      "rewardLabel": "免费激活小元内测资格",
+      "url": "https://jielidou.xyz/xiaoyuan",
+      "validCodes": 0,
+      "remainingActivations": 0,
+      "totalActivated": 8,
+      "totalCompletedReturns": 1,
+      "returnRatePercent": 13
     },
     {
       "slug": "muse",
@@ -35,10 +48,10 @@
       "tagline": "Meta AI · 各得 10 亿 Token",
       "rewardLabel": "双方各得 10 亿（1B）Token",
       "url": "https://jielidou.xyz/muse",
-      "validCodes": 337,
-      "remainingActivations": 861,
-      "totalActivated": 798,
-      "totalCompletedReturns": 604,
+      "validCodes": 359,
+      "remainingActivations": 929,
+      "totalActivated": 820,
+      "totalCompletedReturns": 621,
       "returnRatePercent": 76
     },
     {
@@ -48,69 +61,69 @@
       "tagline": "AI 生图/视频 · 双方各 +30 积分",
       "rewardLabel": "手机注册立得 +30 永久积分 + 每日登录 5 积分",
       "url": "https://jielidou.xyz/upmiao",
-      "validCodes": 70,
-      "remainingActivations": 155,
-      "totalActivated": 73,
-      "totalCompletedReturns": 55,
-      "returnRatePercent": 75
+      "validCodes": 73,
+      "remainingActivations": 159,
+      "totalActivated": 78,
+      "totalCompletedReturns": 57,
+      "returnRatePercent": 73
     }
   ],
   "recentActivity": [
     {
       "type": "return",
-      "number": 3422,
-      "nickname": "Achilles",
+      "number": 3551,
+      "nickname": "PikaRN",
       "shares": null,
-      "at": "2026-12-29T23:36:32.114Z"
+      "at": "2026-12-30T06:24:09.311Z"
     },
     {
       "type": "claim",
-      "number": 3423,
-      "nickname": "QQ豆友 3612",
+      "number": 3552,
+      "nickname": "QQ豆友 9166",
       "shares": null,
-      "at": "2026-12-29T23:35:15.725Z"
+      "at": "2026-12-30T06:23:37.920Z"
     },
     {
       "type": "claim",
-      "number": 3422,
-      "nickname": "Achilles",
+      "number": 3551,
+      "nickname": "PikaRN",
       "shares": null,
-      "at": "2026-12-29T23:33:50.991Z"
+      "at": "2026-12-30T06:22:39.231Z"
     },
     {
       "type": "return",
-      "number": 3421,
-      "nickname": "Tyy",
+      "number": 3550,
+      "nickname": "QQ豆友 5008",
       "shares": null,
-      "at": "2026-12-29T23:09:49.552Z"
+      "at": "2026-12-30T06:21:26.946Z"
+    },
+    {
+      "type": "donate",
+      "number": null,
+      "nickname": "QQ豆友 5223",
+      "shares": 2,
+      "at": "2026-12-30T06:20:24.233Z"
     },
     {
       "type": "claim",
-      "number": 3421,
-      "nickname": "Tyy",
+      "number": 3550,
+      "nickname": "QQ豆友 5008",
       "shares": null,
-      "at": "2026-12-29T23:04:17.326Z"
+      "at": "2026-12-30T06:19:48.462Z"
     },
     {
       "type": "return",
-      "number": 3420,
-      "nickname": "Leo",
+      "number": 3548,
+      "nickname": "夏末",
       "shares": null,
-      "at": "2026-12-29T22:57:46.741Z"
+      "at": "2026-12-30T06:16:56.393Z"
     },
     {
       "type": "claim",
-      "number": 3420,
-      "nickname": "Leo",
+      "number": 3549,
+      "nickname": "lism l",
       "shares": null,
-      "at": "2026-12-29T22:56:32.194Z"
-    },
-    {
-      "type": "return",
-      "number": 3419,
-      "nickname": "老公说要让我体验奥运会前三名的感觉 一下就把银金铜进我嘴里了",
-      "shares": null,
-      "at": "2026-12-29T22:37:45.068Z"
+      "at": "2026-12-30T06:16:47.525Z"
     }
   ],
   "authMethods": [
@@ -136,5 +149,5 @@
     "creatorX": "https://x.com/byhmiao",
     "qqGroup": "649082931"
   },
-  "updatedAt": "2026-12-29T23:37:55.626Z"
+  "updatedAt": "2026-12-30T06:25:17.674Z"
 }
