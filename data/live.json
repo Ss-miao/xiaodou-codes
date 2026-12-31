@@ -8,10 +8,10 @@
     "officialUrl": "https://www.doubao.com/xiaodou/"
   },
   "livePool": {
-    "validCodes": 1804,
-    "remainingActivations": 1805,
-    "totalActivated": 3757,
-    "totalCompletedReturns": 2954,
+    "validCodes": 1828,
+    "remainingActivations": 1828,
+    "totalActivated": 3848,
+    "totalCompletedReturns": 3023,
     "returnRatePercent": 79
   },
   "projects": [
@@ -22,10 +22,10 @@
       "tagline": "豆包个人 AI 助理 · 传 2 留 1",
       "rewardLabel": "免费激活小豆内测资格",
       "url": "https://jielidou.xyz/xiaodou",
-      "validCodes": 1804,
-      "remainingActivations": 1805,
-      "totalActivated": 3757,
-      "totalCompletedReturns": 2954,
+      "validCodes": 1828,
+      "remainingActivations": 1828,
+      "totalActivated": 3848,
+      "totalCompletedReturns": 3023,
       "returnRatePercent": 79
     },
     {
@@ -37,9 +37,9 @@
       "url": "https://jielidou.xyz/xiaoyuan",
       "validCodes": 0,
       "remainingActivations": 0,
-      "totalActivated": 10,
+      "totalActivated": 18,
       "totalCompletedReturns": 1,
-      "returnRatePercent": 10
+      "returnRatePercent": 6
     },
     {
       "slug": "muse",
@@ -48,11 +48,11 @@
       "tagline": "Meta AI · 各得 10 亿 Token",
       "rewardLabel": "双方各得 10 亿（1B）Token",
       "url": "https://jielidou.xyz/muse",
-      "validCodes": 395,
-      "remainingActivations": 968,
-      "totalActivated": 905,
-      "totalCompletedReturns": 683,
-      "returnRatePercent": 75
+      "validCodes": 381,
+      "remainingActivations": 929,
+      "totalActivated": 923,
+      "totalCompletedReturns": 700,
+      "returnRatePercent": 76
     },
     {
       "slug": "upmiao",
@@ -61,69 +61,69 @@
       "tagline": "AI 生图/视频 · 双方各 +30 积分",
       "rewardLabel": "手机注册立得 +30 永久积分 + 每日登录 5 积分",
       "url": "https://jielidou.xyz/upmiao",
-      "validCodes": 78,
-      "remainingActivations": 163,
-      "totalActivated": 89,
-      "totalCompletedReturns": 60,
-      "returnRatePercent": 67
+      "validCodes": 81,
+      "remainingActivations": 165,
+      "totalActivated": 96,
+      "totalCompletedReturns": 63,
+      "returnRatePercent": 66
     }
   ],
   "recentActivity": [
     {
-      "type": "return",
-      "number": 3867,
-      "nickname": "我智力有问题",
-      "shares": null,
-      "at": "2026-12-31T10:47:45.347Z"
-    },
-    {
       "type": "claim",
-      "number": 3867,
-      "nickname": "我智力有问题",
+      "number": 3961,
+      "nickname": "Superchaser",
       "shares": null,
-      "at": "2026-12-31T10:45:25.819Z"
+      "at": "2026-12-31T18:44:18.434Z"
     },
     {
       "type": "return",
-      "number": 3866,
-      "nickname": "XuxiaoXu",
+      "number": 3957,
+      "nickname": "Lucas",
       "shares": null,
-      "at": "2026-12-31T10:42:46.072Z"
+      "at": "2026-12-31T18:40:32.808Z"
     },
     {
       "type": "claim",
-      "number": 3866,
-      "nickname": "XuxiaoXu",
+      "number": 3960,
+      "nickname": "Dulce",
       "shares": null,
-      "at": "2026-12-31T10:41:42.353Z"
-    },
-    {
-      "type": "donate",
-      "number": null,
-      "nickname": "热心豆友",
-      "shares": 2,
-      "at": "2026-12-31T10:36:47.122Z"
+      "at": "2026-12-31T18:31:40.280Z"
     },
     {
       "type": "return",
-      "number": 3865,
-      "nickname": "kamael0909.eth",
+      "number": 3959,
+      "nickname": "QQ豆友 8153",
       "shares": null,
-      "at": "2026-12-31T10:34:30.639Z"
+      "at": "2026-12-31T18:31:09.909Z"
     },
     {
       "type": "claim",
-      "number": 3865,
-      "nickname": "kamael0909.eth",
+      "number": 3959,
+      "nickname": "QQ豆友 8153",
       "shares": null,
-      "at": "2026-12-31T10:31:02.665Z"
+      "at": "2026-12-31T18:29:51.398Z"
+    },
+    {
+      "type": "return",
+      "number": 3956,
+      "nickname": "SHANE",
+      "shares": null,
+      "at": "2026-12-31T18:27:30.924Z"
     },
     {
       "type": "claim",
-      "number": 3864,
-      "nickname": "Houcheng Wu",
+      "number": 3958,
+      "nickname": "jmini",
       "shares": null,
-      "at": "2026-12-31T10:30:05.564Z"
+      "at": "2026-12-31T18:26:41.481Z"
+    },
+    {
+      "type": "claim",
+      "number": 3957,
+      "nickname": "Lucas",
+      "shares": null,
+      "at": "2026-12-31T18:26:26.753Z"
     }
   ],
   "authMethods": [
@@ -149,5 +149,5 @@
     "creatorX": "https://x.com/byhmiao",
     "qqGroup": "1137691201"
   },
-  "updatedAt": "2026-12-31T10:54:17.614Z"
+  "updatedAt": "2026-12-31T18:45:03.250Z"
 }
