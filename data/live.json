@@ -8,10 +8,10 @@
     "officialUrl": "https://www.doubao.com/xiaodou/"
   },
   "livePool": {
-    "validCodes": 1924,
-    "remainingActivations": 1929,
-    "totalActivated": 4211,
-    "totalCompletedReturns": 3263,
+    "validCodes": 1918,
+    "remainingActivations": 1919,
+    "totalActivated": 4252,
+    "totalCompletedReturns": 3281,
     "returnRatePercent": 77
   },
   "projects": [
@@ -22,10 +22,10 @@
       "tagline": "豆包个人 AI 助理 · 传 2 留 1",
       "rewardLabel": "免费激活小豆内测资格",
       "url": "https://jielidou.xyz/xiaodou",
-      "validCodes": 1924,
-      "remainingActivations": 1929,
-      "totalActivated": 4211,
-      "totalCompletedReturns": 3263,
+      "validCodes": 1918,
+      "remainingActivations": 1919,
+      "totalActivated": 4252,
+      "totalCompletedReturns": 3281,
       "returnRatePercent": 77
     },
     {
@@ -35,11 +35,11 @@
       "tagline": "1 码传 2 人 · 留 1 份给亲友 · 邀请制内测",
       "rewardLabel": "免费激活小元内测资格",
       "url": "https://jielidou.xyz/xiaoyuan",
-      "validCodes": 0,
-      "remainingActivations": 0,
-      "totalActivated": 35,
+      "validCodes": 325,
+      "remainingActivations": 325,
+      "totalActivated": 100,
       "totalCompletedReturns": 1,
-      "returnRatePercent": 3
+      "returnRatePercent": 1
     },
     {
       "slug": "muse",
@@ -48,11 +48,11 @@
       "tagline": "Meta AI · 各得 10 亿 Token",
       "rewardLabel": "双方各得 10 亿（1B）Token",
       "url": "https://jielidou.xyz/muse",
-      "validCodes": 409,
-      "remainingActivations": 981,
-      "totalActivated": 1005,
-      "totalCompletedReturns": 759,
-      "returnRatePercent": 76
+      "validCodes": 421,
+      "remainingActivations": 1008,
+      "totalActivated": 1017,
+      "totalCompletedReturns": 765,
+      "returnRatePercent": 75
     },
     {
       "slug": "upmiao",
@@ -61,69 +61,69 @@
       "tagline": "AI 生图/视频 · 双方各 +30 积分",
       "rewardLabel": "手机注册立得 +30 永久积分 + 每日登录 5 积分",
       "url": "https://jielidou.xyz/upmiao",
-      "validCodes": 99,
-      "remainingActivations": 194,
-      "totalActivated": 120,
-      "totalCompletedReturns": 78,
-      "returnRatePercent": 65
+      "validCodes": 100,
+      "remainingActivations": 193,
+      "totalActivated": 124,
+      "totalCompletedReturns": 79,
+      "returnRatePercent": 64
     }
   ],
   "recentActivity": [
     {
       "type": "return",
-      "number": 4335,
-      "nickname": "QQ豆友 2782",
+      "number": 4378,
+      "nickname": "QQ豆友 7722",
       "shares": null,
-      "at": "2027-01-01T17:19:28.018Z"
+      "at": "2027-01-01T23:32:41.302Z"
     },
     {
       "type": "claim",
-      "number": 4335,
-      "nickname": "QQ豆友 2782",
+      "number": 4378,
+      "nickname": "QQ豆友 7722",
       "shares": null,
-      "at": "2027-01-01T17:17:12.481Z"
-    },
-    {
-      "type": "return",
-      "number": 4333,
-      "nickname": "Carrie Goodrich",
-      "shares": null,
-      "at": "2027-01-01T17:17:01.570Z"
+      "at": "2027-01-01T23:29:46.409Z"
     },
     {
       "type": "claim",
-      "number": 4334,
-      "nickname": "Freddie Fang",
+      "number": 4377,
+      "nickname": "QQ豆友 7785",
       "shares": null,
-      "at": "2027-01-01T17:16:12.119Z"
-    },
-    {
-      "type": "claim",
-      "number": 4333,
-      "nickname": "Carrie Goodrich",
-      "shares": null,
-      "at": "2027-01-01T17:15:04.797Z"
+      "at": "2027-01-01T23:25:12.396Z"
     },
     {
       "type": "donate",
       "number": null,
-      "nickname": "Bingmeimx",
+      "nickname": "热心豆友",
       "shares": 2,
-      "at": "2027-01-01T17:11:14.854Z"
+      "at": "2027-01-01T23:21:40.893Z"
     },
     {
-      "type": "return",
-      "number": 3542,
-      "nickname": "QQ豆友 5125",
-      "shares": null,
-      "at": "2027-01-01T17:09:34.891Z"
+      "type": "donate",
+      "number": null,
+      "nickname": "热心豆友",
+      "shares": 2,
+      "at": "2027-01-01T23:20:06.479Z"
     },
     {
       "type": "claim",
-      "number": 4332,
-      "nickname": "Zack",
+      "number": 4376,
+      "nickname": "QQ豆友 6147",
       "shares": null,
-      "at": "2027-01-01T17:09:20.499Z"
+      "at": "2027-01-01T23:15:52.112Z"
+    },
+    {
+      "type": "claim",
+      "number": 4375,
+      "nickname": "Ding",
+      "shares": null,
+      "at": "2027-01-01T23:14:07.153Z"
+    },
+    {
+      "type": "return",
+      "number": 4373,
+      "nickname": "Bob Jay",
+      "shares": null,
+      "at": "2027-01-01T23:07:06.477Z"
     }
   ],
   "authMethods": [
@@ -149,5 +149,5 @@
     "creatorX": "https://x.com/byhmiao",
     "qqGroup": "1137691201"
   },
-  "updatedAt": "2027-01-01T17:24:21.470Z"
+  "updatedAt": "2027-01-01T23:37:09.310Z"
 }
