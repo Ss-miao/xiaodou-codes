@@ -8,10 +8,10 @@
     "officialUrl": "https://www.doubao.com/xiaodou/"
   },
   "livePool": {
-    "validCodes": 1926,
-    "remainingActivations": 1927,
-    "totalActivated": 4331,
-    "totalCompletedReturns": 3330,
+    "validCodes": 1962,
+    "remainingActivations": 1964,
+    "totalActivated": 4421,
+    "totalCompletedReturns": 3399,
     "returnRatePercent": 77
   },
   "projects": [
@@ -22,10 +22,10 @@
       "tagline": "豆包个人 AI 助理 · 传 2 留 1",
       "rewardLabel": "免费激活小豆内测资格",
       "url": "https://jielidou.xyz/xiaodou",
-      "validCodes": 1926,
-      "remainingActivations": 1927,
-      "totalActivated": 4331,
-      "totalCompletedReturns": 3330,
+      "validCodes": 1962,
+      "remainingActivations": 1964,
+      "totalActivated": 4421,
+      "totalCompletedReturns": 3399,
       "returnRatePercent": 77
     },
     {
@@ -37,7 +37,7 @@
       "url": "https://jielidou.xyz/xiaoyuan",
       "validCodes": 0,
       "remainingActivations": 0,
-      "totalActivated": 38,
+      "totalActivated": 37,
       "totalCompletedReturns": 1,
       "returnRatePercent": 3
     },
@@ -48,10 +48,10 @@
       "tagline": "Meta AI · 各得 10 亿 Token",
       "rewardLabel": "双方各得 10 亿（1B）Token",
       "url": "https://jielidou.xyz/muse",
-      "validCodes": 420,
-      "remainingActivations": 1035,
-      "totalActivated": 1027,
-      "totalCompletedReturns": 772,
+      "validCodes": 417,
+      "remainingActivations": 1030,
+      "totalActivated": 1045,
+      "totalCompletedReturns": 785,
       "returnRatePercent": 75
     },
     {
@@ -61,69 +61,69 @@
       "tagline": "AI 生图/视频 · 双方各 +30 积分",
       "rewardLabel": "手机注册立得 +30 永久积分 + 每日登录 5 积分",
       "url": "https://jielidou.xyz/upmiao",
-      "validCodes": 104,
-      "remainingActivations": 197,
-      "totalActivated": 129,
-      "totalCompletedReturns": 82,
-      "returnRatePercent": 64
+      "validCodes": 108,
+      "remainingActivations": 201,
+      "totalActivated": 137,
+      "totalCompletedReturns": 85,
+      "returnRatePercent": 62
     }
   ],
   "recentActivity": [
     {
-      "type": "claim",
-      "number": 4459,
-      "nickname": "Linhui Huang",
-      "shares": null,
-      "at": "2027-01-02T06:12:39.062Z"
-    },
-    {
-      "type": "return",
-      "number": 4458,
-      "nickname": "上上下不来",
-      "shares": null,
-      "at": "2027-01-02T06:12:34.814Z"
+      "type": "donate",
+      "number": null,
+      "nickname": "ghhhhh",
+      "shares": 2,
+      "at": "2027-01-02T13:44:03.452Z"
     },
     {
       "type": "claim",
-      "number": 4458,
-      "nickname": "上上下不来",
+      "number": 4555,
+      "nickname": "陈强",
       "shares": null,
-      "at": "2027-01-02T06:11:56.001Z"
+      "at": "2027-01-02T13:40:59.927Z"
+    },
+    {
+      "type": "return",
+      "number": 4554,
+      "nickname": "QQ豆友 1955",
+      "shares": null,
+      "at": "2027-01-02T13:38:48.840Z"
     },
     {
       "type": "claim",
-      "number": 4457,
-      "nickname": "David Dong",
+      "number": 4554,
+      "nickname": "QQ豆友 1955",
       "shares": null,
-      "at": "2027-01-02T06:09:26.645Z"
+      "at": "2027-01-02T13:38:02.024Z"
     },
     {
       "type": "return",
-      "number": 4455,
-      "nickname": "QQ豆友 4071",
+      "number": 4553,
+      "nickname": "QQ豆友 5457",
       "shares": null,
-      "at": "2027-01-02T06:07:54.235Z"
+      "at": "2027-01-02T13:36:12.579Z"
     },
     {
       "type": "return",
-      "number": 4456,
-      "nickname": "Peter",
+      "number": 4552,
+      "nickname": "Tocino",
       "shares": null,
-      "at": "2027-01-02T06:07:48.766Z"
-    },
-    {
-      "type": "return",
-      "number": 4454,
-      "nickname": "zou feiji",
-      "shares": null,
-      "at": "2027-01-02T06:06:47.317Z"
+      "at": "2027-01-02T13:34:56.132Z"
     },
     {
       "type": "claim",
-      "number": 4456,
-      "nickname": "Peter",
+      "number": 4553,
+      "nickname": "QQ豆友 5457",
       "shares": null,
-      "at": "2027-01-02T06:05:50.209Z"
+      "at": "2027-01-02T13:33:51.447Z"
+    },
+    {
+      "type": "claim",
+      "number": 4552,
+      "nickname": "Tocino",
+      "shares": null,
+      "at": "2027-01-02T13:32:59.288Z"
     }
   ],
   "authMethods": [
@@ -149,5 +149,5 @@
     "creatorX": "https://x.com/byhmiao",
     "qqGroup": "1137691201"
   },
-  "updatedAt": "2027-01-02T06:12:43.073Z"
+  "updatedAt": "2027-01-02T13:44:39.224Z"
 }
